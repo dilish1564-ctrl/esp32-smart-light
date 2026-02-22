@@ -20,3 +20,11 @@ This project demonstrates a web-controlled smart light using ESP32.
 3. Open ESP32 IP address in browser
 
 Source code is provided for learning purposes.
+
+## Wiring Diagram
+Connect the relay to GPIO (your pin number).
+Connect LCD via I2C.
+Connect push button to a digital input pin.
+
+## License
+This project is open-source and free to use for educational purposes.
